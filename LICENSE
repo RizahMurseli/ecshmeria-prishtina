@@ -1,0 +1,25 @@
+Prishtina · Kompasi i ekspozimit
+Copyright (c) 2026 Rizah Murseli. Të gjitha të drejtat e rezervuara. All rights reserved.
+
+SHQIP
+Kodi, metoda, kriteret, tekstet dhe dizajni i këtij aplikacioni janë pronë e autorit.
+Lejohet vetëm përdorimi i aplikacionit përmes faqes së publikuar. Pa leje paraprake
+me shkrim nga autori ndalohet kopjimi, modifikimi, ripublikimi, shpërndarja ose
+përdorimi i kodit dhe i metodës, tërësisht ose pjesërisht, në projekte të tjera.
+
+ENGLISH
+The code, method, criteria, texts and design of this application are the property of
+the author. You may only use the application through its published website. Copying,
+modifying, republishing, distributing or using the code or the method, in whole or in
+part, in other projects is prohibited without the author's prior written permission.
+
+PËRJASHTIME / EXCEPTIONS
+- Të dhënat e hartës në city.js dhe heat.js janë nxjerrë nga OpenStreetMap
+  (© OpenStreetMap contributors) dhe mbeten nën Open Database License (ODbL 1.0):
+  https://opendatacommons.org/licenses/odbl/
+  Map data in city.js and heat.js is derived from OpenStreetMap
+  (© OpenStreetMap contributors) and remains under the ODbL 1.0.
+- polygon-clipping.js mbetet nën licencën MIT (shih polygon-clipping-LICENSE.md).
+  polygon-clipping.js remains under the MIT licence (see polygon-clipping-LICENSE.md).
+
+Për leje / For permission: Rizah Murseli.
