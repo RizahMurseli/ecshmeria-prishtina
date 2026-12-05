@@ -1,9 +1,9 @@
-# Prishtina · Kompasi i ekspozimit
+# Prishtina · Ecshmëria urbane
 
-Aplikacion për analizën e dukshmërisë urbane dhe të cilësisë së ecjes në Prishtinë.
-An application for analysing urban visibility and walking quality in Prishtina.
+Aplikacion për cilësinë e ecjes dhe lëvizjen pa makinë në Prishtinë: sa e këndshme, e qetë dhe e gjallë është çdo rrugë për këmbësorin.
+An application for walking quality and car-free mobility in Prishtina: how pleasant, quiet and lively each street is for people on foot.
 
-**Hape aplikacionin / Open the app:** https://rizahmurseli.github.io/kompasi-prishtina/
+**Hape aplikacionin / Open the app:** https://rizahmurseli.github.io/ecshmeria-prishtina/
 
 © 2026 Rizah Murseli. Të gjitha të drejtat e rezervuara. All rights reserved. Shih / see [LICENSE](LICENSE).
 
